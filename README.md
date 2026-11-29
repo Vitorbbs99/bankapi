@@ -86,6 +86,20 @@ API para simular saque/depósito de um usuário.
   }
 ]
 ```
+## Testes e Cobertura
+
+O projeto exige **mínimo de 90% de cobertura de testes unitários**, medida pelo JaCoCo (controllers não entram no cálculo). Para rodar os testes e confirmar a cobertura:
+
+```
+./mvnw verify
+```
+
+O `verify` executa os testes, gera o relatório JaCoCo em `target/site/jacoco/index.html` e **falha o build** se a cobertura ficar abaixo de 90%. Para gerar apenas o relatório sem o check:
+
+```
+./mvnw test jacoco:report
+```
+
 ## Melhorias
 
 * **Cache Redis**: Nos usuários para reduzir latência em leitura pesada.
